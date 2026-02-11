@@ -1,0 +1,27 @@
+{
+  "source_branch": "dev",
+  "target_branch": "main",
+  "groups": [
+    {
+      "name": "fix bug B1",
+      "commits": [
+        "abc1234",
+        "def5678",
+        "ghi9012"
+      ]
+    },
+    {
+      "name": "add feature X",
+      "commits": [
+        "jkl3456"
+      ]
+    },
+    {
+      "name": "refactor module Y",
+      "commits": [
+        "mno7890",
+        "pqr1234"
+      ]
+    }
+  ]
+}
